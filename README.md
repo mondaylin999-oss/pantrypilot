@@ -81,4 +81,4 @@ The original server behavior is included in docs/static-api.js, with the seeded 
 
 To publish it, set GitHub Pages to deploy from the main branch and the /docs folder. To try it locally, serve this repository folder with any static file server and open /docs/. Opening docs/index.html directly from disk may not load the scripts.
 
-The source app at the repository root is unchanged and still runs with its own local server, as described above.
+The source app at the repository root still runs with its own local server, as described above. The GitHub Pages copy in docs/ uses the same interface, with asset paths kept relative so the demo continues to load from /pantrypilot/.
