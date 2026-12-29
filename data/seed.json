@@ -1,0 +1,23 @@
+{
+  "today": "2026-12-28",
+  "flatmates": [
+    { "name": "Asha", "weekly_budget": 700, "diet": "vegetarian", "notes": "No eggs" },
+    { "name": "Rohit", "weekly_budget": 900, "diet": "none", "notes": "Eats everything" },
+    { "name": "Lin", "weekly_budget": 800, "diet": "no-pork", "notes": "Avoids pork" },
+    { "name": "Meera", "weekly_budget": 650, "diet": "vegan", "notes": "No dairy or eggs" }
+  ],
+  "pantry": [
+    { "name": "Rice", "qty": 2, "unit": "kg", "expiry": "2027-06-01", "category": "grain" },
+    { "name": "Toor dal", "qty": 0.8, "unit": "kg", "expiry": "2027-03-01", "category": "pulse" },
+    { "name": "Onion", "qty": 6, "unit": "pcs", "expiry": "2027-01-08", "category": "veg" },
+    { "name": "Tomato", "qty": 4, "unit": "pcs", "expiry": "2026-12-30", "category": "veg" },
+    { "name": "Spinach", "qty": 1, "unit": "bunch", "expiry": "2026-12-29", "category": "veg" },
+    { "name": "Potato", "qty": 1, "unit": "kg", "expiry": "2027-01-10", "category": "veg" },
+    { "name": "Cooking oil", "qty": 0.6, "unit": "L", "expiry": "2027-08-01", "category": "staple" },
+    { "name": "Bread", "qty": 1, "unit": "loaf", "expiry": "2026-12-29", "category": "grain" },
+    { "name": "Chickpeas", "qty": 0.4, "unit": "kg", "expiry": "2027-04-01", "category": "pulse" },
+    { "name": "Pasta", "qty": 0.5, "unit": "kg", "expiry": "2027-05-01", "category": "grain" },
+    { "name": "Milk", "qty": 1, "unit": "L", "expiry": "2026-12-31", "category": "dairy" },
+    { "name": "Eggs", "qty": 6, "unit": "pcs", "expiry": "2027-01-04", "category": "protein" }
+  ]
+}
